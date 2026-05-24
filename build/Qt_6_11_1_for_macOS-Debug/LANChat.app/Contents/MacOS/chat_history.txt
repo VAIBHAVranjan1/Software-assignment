@@ -1,0 +1,22 @@
+2026-05-24 17:15:32|alice|Vaibhav|hi
+2026-05-24 17:15:32|Vaibhav|Vaibhav|hi
+2026-05-24 17:15:46|Vaibhav|alice|what's your real name
+2026-05-24 17:15:46|alice|alice|what's your real name
+2026-05-24 17:15:54|alice|Vaibhav|my name is vaibhav
+2026-05-24 17:15:54|Vaibhav|Vaibhav|my name is vaibhav
+2026-05-24 17:16:09|Vaibhav|alice|my real name is also alice
+2026-05-24 17:16:09|alice|alice|my real name is also alice
+2026-05-24 17:16:19|alice|Vaibhav|which class are you in
+2026-05-24 17:16:19|Vaibhav|Vaibhav|which class are you in
+2026-05-24 17:16:28|Vaibhav|alice|i am in CSE 2023-27
+2026-05-24 17:16:28|alice|alice|i am in CSE 2023-27
+2026-05-24 17:16:36|alice|Vaibhav|what i am in the same class
+2026-05-24 17:16:36|Vaibhav|Vaibhav|what i am in the same class
+2026-05-24 17:16:58|Vaibhav|alice|why then i didn't meet you yet
+2026-05-24 17:16:58|alice|alice|why then i didn't meet you yet
+2026-05-24 17:17:21|alice|Vaibhav|dumbass, today is the first day
+2026-05-24 17:17:21|Vaibhav|Vaibhav|dumbass, today is the first day
+2026-05-24 17:17:46|alice|Vaibhav|hi
+2026-05-24 17:17:46|Vaibhav|Vaibhav|hi
+2026-05-24 17:18:03|alice|Vaibhav|kya haal
+2026-05-24 17:18:03|Vaibhav|Vaibhav|kya haal
